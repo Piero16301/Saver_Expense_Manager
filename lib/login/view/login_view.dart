@@ -183,14 +183,15 @@ class LoginView extends StatelessWidget {
                             const SizedBox(height: 24),
 
                             // Register Button
-                            Row(
-                              mainAxisAlignment: MainAxisAlignment.center,
+                            Wrap(
+                              alignment: WrapAlignment.center,
+                              crossAxisAlignment: WrapCrossAlignment.center,
+                              spacing: 4,
                               children: [
                                 Text(
                                   l10n.noAccount,
                                   style: Theme.of(context).textTheme.bodyMedium,
                                 ),
-                                const SizedBox(width: 4),
                                 ExpressiveButton.text(
                                   size: ExpressiveButtonSize.small,
                                   onPressed: state.status.isLoading
