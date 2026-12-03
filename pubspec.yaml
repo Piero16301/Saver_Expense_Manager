@@ -13,7 +13,7 @@ dependencies:
   country_flags: ^4.1.2
   cunning_document_scanner: ^3.1.0
   equatable: ^3.0.0
-  expressive_kit: ^0.1.3
+  expressive_kit: ^2.0.1
   file_picker: ^13.4.1
   firebase_ai: ^5.2.0
   firebase_analytics: ^13.1.0
@@ -32,19 +32,19 @@ dependencies:
   flutter_markdown_plus: ^1.0.12
   gemini_nano_android: ^1.3.0
   get_it: ^9.3.0
-  go_router: ^18.1.4
+  go_router: ^18.1.5
   google_sign_in: ^7.2.0
   http: ^1.6.0
   hugeicons: ^4.4.0
   intl: ^0.20.3
-  material_ui: ^1.11.1
+  material_ui: ^1.12.0
   mime: ^2.1.0
   open_file: ^4.0.0
   package_info_plus: ^10.2.2
   path_provider: ^2.1.6
   shared_preferences: ^2.5.6
-  syncfusion_flutter_charts: ^35.2.13
-  syncfusion_flutter_core: ^35.2.13
+  syncfusion_flutter_charts: ^35.2.15
+  syncfusion_flutter_core: ^35.2.15
   uuid: ^4.6.0
   web: ^1.1.2
 
@@ -57,7 +57,7 @@ dev_dependencies:
   network_image_mock: ^2.1.1
   path_provider_platform_interface: ^2.1.3
   plugin_platform_interface: ^2.1.8
-  very_good_analysis: ^11.0.0
+  very_good_analysis: ^11.1.0
 
 flutter_launcher_icons:
   android: true
